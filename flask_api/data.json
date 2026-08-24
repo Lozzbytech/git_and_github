@@ -1,8 +1,8 @@
 [
     {
         "id": 1,
-        "name": "anurag tiwari",
-        "email": "anurag@example.com"
+        "name": "anish tiwari",
+        "email": "anish@example.com"
     },
     {
         "id": 2,
@@ -11,12 +11,12 @@
     },
     {
         "id": 3,
-        "name": "ramesh meena",
-        "email": "ramesh.meena@example.com"
+        "name": "ram meena",
+        "email": "ram.meena@example.com"
     }
      {
         "id": 4,
-        "name": "ankur meena",
-        "email": "ankur.meena@example.com"
+        "name": "anita meena",
+        "email": "anita.meena@example.com"
     }
 ]
