@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Page</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+        }
+
+        .todo-container {
+            width: 100%;
+            max-width: 480px;
+            background: #ffffff;
+            padding: 30px 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #1f2937;
+        }
+
+        .todo-form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        label {
+            font-weight: 600;
+            color: #374151;
+        }
+
+        input, textarea, button {
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        input, textarea {
+            border: 1px solid #d1d5db;
+            background: #fff;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 110px;
+        }
+
+        button {
+            background: #2563eb;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+    <div class="todo-container">
+        <h1>To-Do Page</h1>
+
+        <form class="todo-form">
+            <label for="itemName">Item Name</label>
+            <input type="text" id="itemName" name="itemName" placeholder="Enter item name">
+
+            <label for="itemDescription">Item Description</label>
+            <textarea id="itemDescription" name="itemDescription" placeholder="Enter item description"></textarea>
+
+            <button type="submit">Add Item</button>
+        </form>
+    </div>
+</body>
+</html>
